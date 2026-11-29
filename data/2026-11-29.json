@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "title": "Follow-up: Adobe estimates US Black Friday online spending at $13.1 billion",
+      "summary": [
+        "Adobe Analytics estimated that US online spending on Black Friday reached $13.1 billion, up 11% from a year earlier, Reuters reported on 28 November.",
+        "The full-day estimate is the new development; it replaces the earlier partial-day figure."
+      ],
+      "why": "A full-day estimate helps retailers compare demand with their capacity plans and prior-year performance.",
+      "language": [
+        {
+          "term": "a full-day estimate",
+          "example": "We will share a full-day estimate of order volume."
+        },
+        {
+          "term": "compare performance with",
+          "example": "The team compared hiring performance with last year's results."
+        }
+      ]
+    },
+    {
+      "title": "Visa and Lianlian report a live AI-agent business purchase",
+      "summary": [
+        "On 18 November, Visa said it and Lianlian DigiTech had completed a live business purchase in Asia Pacific using a payment credential designed for an authorised AI agent.",
+        "Visa said eligible clients could apply for LianLian XCard from that date; the announcement does not establish widespread adoption."
+      ],
+      "why": "The transaction shows one way business purchasing could combine automated execution with spending controls.",
+      "language": [
+        {
+          "term": "a payment credential",
+          "example": "The system stores each payment credential securely."
+        },
+        {
+          "term": "within predefined limits",
+          "example": "The team can approve expenses within predefined limits."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "set out the scope",
+      "example": "Please set out the scope of the recruitment project."
+    },
+    {
+      "term": "a point of comparison",
+      "example": "Last quarter provides a useful point of comparison."
+    },
+    {
+      "term": "gain approval for",
+      "example": "The manager gained approval for an additional role."
+    }
+  ]
+}
