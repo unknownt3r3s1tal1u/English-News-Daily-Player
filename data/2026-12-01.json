@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "title": "Follow-up: THG reports first-time buyers among Muse orders",
+      "summary": [
+        "On 1 December, THG Commerce said 53% of UK orders placed via Meta Muse since launch came from customers new to the participating brands.",
+        "The company did not disclose the number of orders, and the figures have not been independently verified."
+      ],
+      "why": "The reported results offer an early signal for retailers evaluating AI-assisted customer acquisition, but the missing order count limits interpretation.",
+      "language": [
+        {
+          "term": "a first-time buyer",
+          "example": "The campaign attracted a first-time buyer."
+        },
+        {
+          "term": "the number of orders",
+          "example": "Please confirm the number of orders before the review."
+        }
+      ]
+    },
+    {
+      "title": "Xoriant makes an AI shopper-intent tool available to US retailers",
+      "summary": [
+        "Xoriant announced the US launch of Intent360.ai in November, saying it combines signals from stores, online channels and customer service.",
+        "The company says the initial module helps identify churn risks and time customer offers; commercial results are not independently verified."
+      ],
+      "why": "The product illustrates demand for retail systems that connect customer signals to practical actions.",
+      "language": [
+        {
+          "term": "identify churn risks",
+          "example": "The team uses customer feedback to identify churn risks."
+        },
+        {
+          "term": "turn signals into action",
+          "example": "We need to turn hiring signals into action quickly."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a limited evidence base",
+      "example": "We have a limited evidence base for this hiring market."
+    },
+    {
+      "term": "take a closer look at",
+      "example": "Let's take a closer look at the candidate pipeline."
+    },
+    {
+      "term": "meet a business need",
+      "example": "The new workflow must meet a business need."
+    }
+  ]
+}
