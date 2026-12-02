@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "title": "Amazon launches the open-weight Ergo model",
+      "summary": [
+        "On 1 December, Amazon launched Ergo-1.0, an open-weight model designed for coding agents and professional work.",
+        "AWS says the model is available through Amazon Bedrock and its weights can be downloaded for self-hosting."
+      ],
+      "why": "More deployment choices may help engineering teams compare hosting, control and operating costs.",
+      "language": [
+        {
+          "term": "deployment options",
+          "example": "We compared deployment options before choosing a provider."
+        },
+        {
+          "term": "run on your own hardware",
+          "example": "The team can run the tool on its own hardware."
+        }
+      ]
+    },
+    {
+      "title": "AWS and OpenAI expand enterprise cybersecurity collaboration",
+      "summary": [
+        "On 1 December, AWS announced that eligible customers can use OpenAI's GPT-6 Cyber through Amazon Bedrock.",
+        "The companies also announced a joint engineering offering to help customers deploy AI in their own environments."
+      ],
+      "why": "The announcement gives enterprise teams another route to access specialised AI security tools and deployment support.",
+      "language": [
+        {
+          "term": "eligible customers",
+          "example": "Eligible customers can access the new service."
+        },
+        {
+          "term": "deploy in an environment",
+          "example": "The engineers will deploy the tool in a test environment."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "weigh the trade-offs",
+      "example": "We need to weigh the trade-offs before changing the process."
+    },
+    {
+      "term": "a practical use case",
+      "example": "Candidate scheduling is a practical use case for automation."
+    },
+    {
+      "term": "set clear expectations",
+      "example": "Please set clear expectations with the hiring manager."
+    }
+  ]
+}
