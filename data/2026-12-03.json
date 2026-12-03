@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "title": "US employers announce 75,321 job cuts in November",
+      "summary": [
+        "On 3 December, Challenger, Gray & Christmas reported that US-based employers announced 75,321 job cuts in November, up 71% from October.",
+        "The figures track announcements, not necessarily completed layoffs, and are not official unemployment statistics."
+      ],
+      "why": "Announced cuts can help recruiters monitor changes in talent supply while distinguishing plans from actual job losses.",
+      "language": [
+        {
+          "term": "announce job cuts",
+          "example": "The company announced job cuts across several teams."
+        },
+        {
+          "term": "a month-on-month increase",
+          "example": "The report showed a month-on-month increase in vacancies."
+        }
+      ]
+    },
+    {
+      "title": "Amazon confirms corporate job cuts in retail and HR",
+      "summary": [
+        "Amazon confirmed job cuts across several units, including its retail business and human resources, Reuters reported on 1 December.",
+        "A person familiar with the matter told Reuters that fewer than 1,000 workers were affected; Amazon did not confirm that figure in the report."
+      ],
+      "why": "Recruiters tracking e-commerce and HR talent should distinguish the confirmed restructuring from the separately sourced estimate.",
+      "language": [
+        {
+          "term": "affected roles",
+          "example": "The recruiter contacted employees in affected roles."
+        },
+        {
+          "term": "restructure a team",
+          "example": "The company plans to restructure a team next quarter."
+        }
+      ]
+    },
+    {
+      "title": "NIQ and Similarweb launch AI shopping measurement in the US",
+      "summary": [
+        "On 2 December, NIQ announced Agentic Commerce Measurement, a US offering developed with Similarweb.",
+        "The companies say it connects AI product recommendations with product-page traffic and measured online sales; independent performance results were not provided."
+      ],
+      "why": "Retailers may gain a way to evaluate visibility and sales across emerging AI shopping journeys.",
+      "language": [
+        {
+          "term": "measure product visibility",
+          "example": "The team will measure product visibility across shopping channels."
+        },
+        {
+          "term": "connect A with B",
+          "example": "The report connects customer feedback with product decisions."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "track a trend",
+      "example": "We track a trend in applications each month."
+    },
+    {
+      "term": "clarify the scope",
+      "example": "Please clarify the scope of the hiring project."
+    },
+    {
+      "term": "inform a decision",
+      "example": "The data will inform our decision on staffing."
+    }
+  ]
+}
