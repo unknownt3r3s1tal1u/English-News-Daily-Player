@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "title": "Auchan tests AI-assisted store operations in Bordeaux",
+      "summary": [
+        "On 30 November, Auchan, Accenture and Vusion announced a store-operations system deployed at Auchan’s Bordeaux-Bouliac hypermarket.",
+        "The companies say it combines shelf signals with stock and sales data to prioritise staff actions; it is a single-store test."
+      ],
+      "why": "The project illustrates how European retailers can connect shelf technology with daily store workflows.",
+      "language": [
+        {
+          "term": "prioritise tasks",
+          "example": "The hiring team will prioritise tasks before the launch."
+        },
+        {
+          "term": "stock levels",
+          "example": "The dashboard shows stock levels across stores."
+        }
+      ]
+    },
+    {
+      "title": "Threedium unveils a beta for 3D products in AI shopping",
+      "summary": [
+        "On 3 December, London-based Threedium unveiled Project MYLA for interactive 3D products inside AI shopping conversations.",
+        "The company says beta activations are rolling out through AWS Marketplace and Salesforce Commerce Cloud, with pilot programmes open."
+      ],
+      "why": "Retail teams can assess whether interactive product displays make AI shopping channels more useful.",
+      "language": [
+        {
+          "term": "a pilot programme",
+          "example": "We will launch a pilot programme with one retail team."
+        },
+        {
+          "term": "in real time",
+          "example": "Recruiters can review candidate updates in real time."
+        }
+      ]
+    },
+    {
+      "title": "Kroger reports 16% adjusted e-commerce sales growth",
+      "summary": [
+        "In results published on 3 December, US retailer Kroger reported adjusted e-commerce sales growth of 16% for the third quarter ended 7 November.",
+        "The adjusted measure excludes specified fulfillment-centre exits, the sale of Vitacost and the discontinuation of Ship Marketplace."
+      ],
+      "why": "The result offers a retail benchmark, but the adjustment matters when comparing performance across companies.",
+      "language": [
+        {
+          "term": "adjusted sales",
+          "example": "The report compares adjusted sales across two quarters."
+        },
+        {
+          "term": "report quarterly results",
+          "example": "The business will report quarterly results next week."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "make an informed choice",
+      "example": "The candidate can make an informed choice after the briefing."
+    },
+    {
+      "term": "align with",
+      "example": "The hiring plan should align with business priorities."
+    },
+    {
+      "term": "flag an issue",
+      "example": "Please flag an issue before the interview."
+    }
+  ]
+}
