@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "title": "US payroll employment is little changed in November",
+      "summary": [
+        "On 4 December, the US Bureau of Labor Statistics reported that nonfarm payroll employment was essentially unchanged in November, with an estimated decline of 6,000 jobs.",
+        "The unemployment rate changed little at 4.0%; the payroll and unemployment estimates come from different surveys."
+      ],
+      "why": "Recruiters can use the two measures together when assessing the broader hiring environment, while allowing for survey uncertainty and revisions.",
+      "language": [
+        {
+          "term": "nonfarm payrolls",
+          "example": "Nonfarm payrolls provide one measure of the US job market."
+        },
+        {
+          "term": "remain broadly stable",
+          "example": "Hiring demand remained broadly stable last quarter."
+        }
+      ]
+    },
+    {
+      "title": "The Fragrance Shop adds Affirm online in the UK",
+      "summary": [
+        "On 27 November, Retail Technology Innovation Hub reported that The Fragrance Shop had launched Affirm’s payment option online in the UK.",
+        "An Affirm representative said the partners plan to extend the service to more than 200 stores next year; the store rollout is planned, not completed."
+      ],
+      "why": "Retail teams can watch how online payment partnerships move into physical stores.",
+      "language": [
+        {
+          "term": "flexible payment options",
+          "example": "The retailer offers flexible payment options at checkout."
+        },
+        {
+          "term": "a planned expansion",
+          "example": "The team is preparing for a planned expansion into Europe."
+        }
+      ]
+    },
+    {
+      "title": "Boxbar and OVG Middle East formalise automated-bar partnership",
+      "summary": [
+        "A 1 December report said OVG Middle East and Boxbar Tech had entered a partnership to offer automated self-service bars to event operators in the UAE and Saudi Arabia.",
+        "The companies had worked together at UAE events since 2024 and announced a further deployment for the Abu Dhabi Grand Prix."
+      ],
+      "why": "The partnership shows how self-service technology providers can combine a regional operator’s venue relationships with automation.",
+      "language": [
+        {
+          "term": "self-service technology",
+          "example": "The retailer is testing self-service technology in one store."
+        },
+        {
+          "term": "enter into a partnership",
+          "example": "The company entered into a partnership with a local supplier."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "fill a vacancy",
+      "example": "The team hopes to fill the vacancy in January."
+    },
+    {
+      "term": "review the figures",
+      "example": "We will review the figures before the meeting."
+    },
+    {
+      "term": "set a timeline",
+      "example": "Let’s set a timeline for the next hiring round."
+    }
+  ]
+}
