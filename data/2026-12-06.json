@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "title": "Shakers analyses UK technology job postings for November",
+      "summary": [
+        "A Shakers report published on 2 December analysed 67,736 active UK technology job postings in its own index, using data as of 1 December.",
+        "The company’s dataset is a tracked sample and does not represent a complete count of UK tech vacancies."
+      ],
+      "why": "Recruiters can use source-specific job-ad data to inform sourcing, while comparing it cautiously with official vacancy statistics.",
+      "language": [
+        {
+          "term": "an active job posting",
+          "example": "We reviewed each active job posting before contacting candidates."
+        },
+        {
+          "term": "index coverage",
+          "example": "Please check the index coverage before comparing the figures."
+        }
+      ]
+    },
+    {
+      "title": "Amazon and Hyundai announce plans for UK car marketplace",
+      "summary": [
+        "On 25 November, Amazon announced that Amazon Autos is expected to launch in the UK in early 2027, with Hyundai as its first announced automotive partner.",
+        "Amazon says customers will be able to reserve vehicles online and complete purchases with a dealer; the UK service has not yet launched."
+      ],
+      "why": "The proposed partnership illustrates how marketplaces can connect digital product discovery with offline sales.",
+      "language": [
+        {
+          "term": "browse available inventory",
+          "example": "Customers can browse available inventory before visiting a store."
+        },
+        {
+          "term": "complete a purchase",
+          "example": "The customer can complete a purchase with the dealer."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "draw on evidence",
+      "example": "We draw on evidence when assessing the candidate."
+    },
+    {
+      "term": "a hiring priority",
+      "example": "Backend engineering remains a hiring priority."
+    },
+    {
+      "term": "follow up with",
+      "example": "I will follow up with the candidate tomorrow."
+    }
+  ]
+}
