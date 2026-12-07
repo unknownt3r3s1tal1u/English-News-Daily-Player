@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "title": "Cainiao reports growth in cross-border fulfilment",
+      "summary": [
+        "On 7 December, Payload Asia reported that Cainiao’s global warehouse Black Friday order volumes rose 45% year on year.",
+        "It also reported the first large-scale European deployment of Cainiao’s climbing warehouse robots during the shopping period."
+      ],
+      "why": "For European e-commerce teams, the figures and deployment illustrate the operational pressures of peak demand.",
+      "language": [
+        {
+          "term": "cross-border fulfilment",
+          "example": "The team manages cross-border fulfilment for European customers."
+        },
+        {
+          "term": "year-on-year growth",
+          "example": "The report shows year-on-year growth in completed orders."
+        }
+      ]
+    },
+    {
+      "title": "Qwen releases model weights for Qwen4-35B-A3B",
+      "summary": [
+        "On 4 December, Alibaba’s Qwen team made Qwen4-35B-A3B available on Hugging Face and ModelScope.",
+        "Qwen describes it as a multimodal model that accepts text, images and video; capability claims are from the provider."
+      ],
+      "why": "Accessible model weights give technical teams another option to evaluate for internal applications.",
+      "language": [
+        {
+          "term": "model weights",
+          "example": "The team downloaded the model weights for evaluation."
+        },
+        {
+          "term": "multimodal input",
+          "example": "The product supports multimodal input from text and images."
+        }
+      ]
+    },
+    {
+      "title": "Saudi Arabia’s PIF launches a ports and logistics company",
+      "summary": [
+        "On 7 December, Arab News reported that Saudi Arabia’s Public Investment Fund had launched Global Ports and Logistics Co. to connect ports and logistics services.",
+        "PIF expects the company’s partnerships to attract over $13.2 billion in private investment over five years; that figure is a projection."
+      ],
+      "why": "The new organisation could shape future partnerships and demand for logistics capabilities in the region.",
+      "language": [
+        {
+          "term": "attract private investment",
+          "example": "The project aims to attract private investment."
+        },
+        {
+          "term": "a newly established company",
+          "example": "A newly established company is building its hiring team."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "meet demand",
+      "example": "The team added shifts to meet demand during the launch."
+    },
+    {
+      "term": "assess the impact",
+      "example": "We will assess the impact on the hiring timeline."
+    },
+    {
+      "term": "provide context",
+      "example": "Please provide context before sharing the figures."
+    }
+  ]
+}
