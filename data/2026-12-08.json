@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "title": "UK recruitment survey reports further fall in hiring activity",
+      "summary": [
+        "On 7 December, KPMG and the Recruitment and Employment Confederation published a survey indicating that permanent placements and temporary billings fell again in November.",
+        "The findings reflect responses from around 400 UK recruitment and employment consultancies, rather than a count of all employers."
+      ],
+      "why": "For recruiters, the survey offers a timely view of placement activity and candidate availability, with its sample limitations in mind.",
+      "language": [
+        {
+          "term": "permanent placements",
+          "example": "Permanent placements increased across the engineering team."
+        },
+        {
+          "term": "candidate availability",
+          "example": "We review candidate availability before setting the sourcing plan."
+        }
+      ]
+    },
+    {
+      "title": "Wolf & Badger launches a conversational shopping storefront",
+      "summary": [
+        "On 7 December, Retail Technology Innovation Hub reported that marketplace Wolf & Badger had launched an AI storefront built with Swap.",
+        "The retailer says the storefront helps shoppers describe what they want and learn about product materials and sourcing."
+      ],
+      "why": "The launch shows how retail platforms are testing conversational product discovery for independent brands.",
+      "language": [
+        {
+          "term": "product provenance",
+          "example": "The retailer provides product provenance for each supplier."
+        },
+        {
+          "term": "a conversational storefront",
+          "example": "The team is evaluating a conversational storefront for online customers."
+        }
+      ]
+    },
+    {
+      "title": "UAE retail-tech startup Retailhub raises seed funding",
+      "summary": [
+        "Retailhub, a UAE startup focused on retail inventory visibility, has raised $1.2 million in seed funding led by 21 Ventures, Arab Founders reported on 8 December.",
+        "The company plans to use the funding to expand technology deployment across Gulf markets and grow its team."
+      ],
+      "why": "The investment signals interest in tools that help retailers and delivery platforms monitor product availability.",
+      "language": [
+        {
+          "term": "seed funding",
+          "example": "The startup secured seed funding to build its first product."
+        },
+        {
+          "term": "inventory visibility",
+          "example": "Better inventory visibility helps teams identify shortages."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a shortlist of candidates",
+      "example": "I will send the hiring manager a shortlist of candidates."
+    },
+    {
+      "term": "manage expectations",
+      "example": "Please manage expectations about the interview timeline."
+    },
+    {
+      "term": "a point of contact",
+      "example": "She will be the candidate’s point of contact."
+    }
+  ]
+}
