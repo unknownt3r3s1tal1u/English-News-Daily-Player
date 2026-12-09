@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "title": "Morrisons and Nash report progress on rapid grocery delivery",
+      "summary": [
+        "On 9 December, Morrisons and Nash said more than 440 stores were live on the Morrisons Now rapid delivery service.",
+        "They said Nash’s dynamic dispatch agent had been used in pilot stores, where the longest delays fell by more than half; the results are company-reported."
+      ],
+      "why": "The deployment illustrates how dispatch decisions can affect delivery reliability in online grocery operations.",
+      "language": [
+        {
+          "term": "dispatch an order",
+          "example": "The store will dispatch an order through a delivery partner."
+        },
+        {
+          "term": "on-time performance",
+          "example": "The team reviews on-time performance every week."
+        }
+      ]
+    },
+    {
+      "title": "Pepco reports higher annual revenue and prepares for e-commerce",
+      "summary": [
+        "On 9 December, Pepco reported preliminary, unaudited revenue of €4.558 billion for the year ended 30 September 2026, up 8.9%.",
+        "Reuters reported that the retailer is preparing an e-commerce launch, but has not disclosed when or where online sales will begin."
+      ],
+      "why": "The results offer context for a European value retailer considering a move into online sales.",
+      "language": [
+        {
+          "term": "like-for-like revenue",
+          "example": "The report compares like-for-like revenue across stores."
+        },
+        {
+          "term": "net new stores",
+          "example": "The company plans to report net new stores next quarter."
+        }
+      ]
+    },
+    {
+      "title": "HiCCUP raises $42 million for cross-border commerce",
+      "summary": [
+        "On 9 December, Retail Technology Innovation Hub reported that Turkish commerce platform HiCCUP had raised $42 million in a round led by Balderton and Bek Ventures.",
+        "The company says it helps brands sell across more than 30 countries and plans to invest in inventory and AI development."
+      ],
+      "why": "Funding for cross-border commerce infrastructure highlights the importance of listings, logistics and returns in international retail.",
+      "language": [
+        {
+          "term": "enter a new market",
+          "example": "The retailer will enter a new market with a local partner."
+        },
+        {
+          "term": "manage returns",
+          "example": "The operations team will manage returns for online orders."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "work to a deadline",
+      "example": "The team is working to a deadline for the offer."
+    },
+    {
+      "term": "raise a concern",
+      "example": "Please raise a concern if the timeline is unrealistic."
+    },
+    {
+      "term": "a change in scope",
+      "example": "A change in scope may affect the hiring plan."
+    }
+  ]
+}
