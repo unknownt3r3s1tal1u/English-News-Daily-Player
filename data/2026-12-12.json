@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Sam Turner & Sons adds forecasting to inventory management",
+      "summary": [
+        "On 9 December, technology providers announced that UK retailer Sam Turner & Sons had added AGR forecasting to its Orderwise system.",
+        "The retailer’s e-commerce manager said the integration had reduced stock holding and freed warehouse space; no quantified results were provided."
+      ],
+      "why": "Better inventory decisions can help retailers match stock to demand across stores and online.",
+      "language": [
+        {
+          "term": "automated replenishment",
+          "example": "Automated replenishment can reduce manual ordering work."
+        },
+        {
+          "term": "stock holding",
+          "example": "The team aims to reduce stock holding before the next peak season."
+        }
+      ]
+    },
+    {
+      "title": "Hitachi and Sakana AI form a security alliance",
+      "summary": [
+        "On 11 December, Hitachi announced a strategic alliance with Sakana AI covering cyber defence and sovereign AI.",
+        "The companies plan joint research; a Japanese-developed model mentioned in the announcement is planned for release in spring 2027."
+      ],
+      "why": "The alliance highlights demand for security and infrastructure expertise as businesses develop AI systems for sensitive environments.",
+      "language": [
+        {
+          "term": "a strategic alliance",
+          "example": "The retailer formed a strategic alliance with a technology provider."
+        },
+        {
+          "term": "sensitive data",
+          "example": "Recruiters must handle sensitive data carefully."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "raise a question",
+      "example": "Please raise a question if the interview timeline is unclear."
+    },
+    {
+      "term": "align on priorities",
+      "example": "Let us align on priorities before approaching candidates."
+    },
+    {
+      "term": "take ownership of",
+      "example": "She will take ownership of the candidate communication process."
+    }
+  ]
+}
