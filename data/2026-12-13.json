@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "title": "Amazon introduces AI workflows for sellers in India",
+      "summary": [
+        "On 10 December, Amazon announced Seller Assistant Workflows at its Smbhav event in India.",
+        "Amazon says sellers can use the tool to manage orders and track prices, choosing whether actions require approval or run within seller-defined limits."
+      ],
+      "why": "Seller automation could change the skills and oversight needed to manage marketplace operations.",
+      "language": [
+        {
+          "term": "monitor account health",
+          "example": "The operations team monitors account health every morning."
+        },
+        {
+          "term": "seek approval",
+          "example": "Please seek approval before changing the offer."
+        }
+      ]
+    },
+    {
+      "title": "Follow-up: OpenAI introduces GPT-6.3 Astra",
+      "summary": [
+        "On 11 December, OpenAI introduced GPT-6.3 Astra, a newer model than the GPT-6.2 generation previously covered.",
+        "OpenAI says the model is rolling out in ChatGPT and Codex for eligible paid users and is available through its API."
+      ],
+      "why": "A model rollout can affect how teams assess tools for research, coding and business workflows.",
+      "language": [
+        {
+          "term": "a model rollout",
+          "example": "The team will review the model rollout before adopting the tool."
+        },
+        {
+          "term": "a usage limit",
+          "example": "Please check the usage limit before rolling out the tool."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a hiring brief",
+      "example": "I will prepare a hiring brief before sourcing begins."
+    },
+    {
+      "term": "coordinate across teams",
+      "example": "Recruiters coordinate across teams to schedule interviews."
+    },
+    {
+      "term": "a proposed timeline",
+      "example": "We shared a proposed timeline with the hiring manager."
+    }
+  ]
+}
