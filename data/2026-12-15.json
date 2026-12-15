@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "title": "Follow-up: UK vacancies fell slightly in the latest quarter",
+      "summary": [
+        "On 15 December, the Office for National Statistics estimated 704,000 UK vacancies for September to November 2026.",
+        "That was 3,000 fewer than in June to August and 27,000 fewer than a year earlier; the figures are survey estimates."
+      ],
+      "why": "The latest release offers recruiters a measure of demand when planning hiring activity.",
+      "language": [
+        {
+          "term": "a vacancy rate",
+          "example": "The vacancy rate can help the team assess hiring demand."
+        },
+        {
+          "term": "an early estimate",
+          "example": "This is an early estimate of the recruitment budget."
+        }
+      ]
+    },
+    {
+      "title": "John Lewis tests AI shopping assistants",
+      "summary": [
+        "On 15 December, The Retail Bulletin reported that John Lewis had introduced a sponsored gift-shopping agent in ChatGPT as an initial test.",
+        "The retailer is also testing its own conversational assistant with a small number of website customers."
+      ],
+      "why": "The trial shows how retailers are exploring new routes from product discovery to their online stores.",
+      "language": [
+        {
+          "term": "an initial trial",
+          "example": "The hiring team will run an initial trial of the new tool."
+        },
+        {
+          "term": "tailored recommendations",
+          "example": "The platform provides tailored recommendations based on each customer's needs."
+        }
+      ]
+    },
+    {
+      "title": "StrongPoint wins a UK warehouse automation project",
+      "summary": [
+        "On 15 December, StrongPoint announced an approximately NOK 23 million project for an unnamed UK equestrian-products retailer.",
+        "The supplier says the order includes an AutoStore system and automated packaging, with rollout expected in 2027."
+      ],
+      "why": "The order illustrates demand for automated storage and packing in specialist retail operations.",
+      "language": [
+        {
+          "term": "a project award",
+          "example": "The project award will allow the team to expand its logistics work."
+        },
+        {
+          "term": "scheduled for delivery",
+          "example": "The new system is scheduled for delivery next year."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a hiring forecast",
+      "example": "The recruiter updated the hiring forecast after meeting the business team."
+    },
+    {
+      "term": "subject to revision",
+      "example": "The headcount plan is subject to revision."
+    },
+    {
+      "term": "a sample survey",
+      "example": "The report uses a sample survey to assess employee preferences."
+    }
+  ]
+}
