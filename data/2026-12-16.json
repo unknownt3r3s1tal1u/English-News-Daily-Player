@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "title": "Vanta announces a workforce reduction",
+      "summary": [
+        "On 16 December, security software company Vanta said it was reducing its workforce by about 16%.",
+        "Its CEO attributed the decision in part to overlapping responsibilities as the company grew; she also described changes in software development."
+      ],
+      "why": "The announcement illustrates how a technology company is reconsidering team structure as it scales.",
+      "language": [
+        {
+          "term": "a reduction in headcount",
+          "example": "The department announced a reduction in headcount."
+        },
+        {
+          "term": "overlapping responsibilities",
+          "example": "The managers reviewed overlapping responsibilities across the two teams."
+        }
+      ]
+    },
+    {
+      "title": "Jingdong Logistics upgrades a German warehouse",
+      "summary": [
+        "On 15 December, Logistics Manager reported that Jingdong Logistics had upgraded its warehouse in Oberhausen, Germany, serving Joybuy.",
+        "The report describes automated retrieval and packing systems; Jingdong says overall fulfilment efficiency has tripled compared with its previous operations."
+      ],
+      "why": "The upgrade shows how warehouse automation can support e-commerce operations in Europe.",
+      "language": [
+        {
+          "term": "goods-to-person system",
+          "example": "The warehouse uses a goods-to-person system to support picking."
+        },
+        {
+          "term": "processing capacity",
+          "example": "The team is reviewing processing capacity before the sales peak."
+        }
+      ]
+    },
+    {
+      "title": "M&S opens an automated returns centre",
+      "summary": [
+        "On 15 December, Retail Gazette reported that M&S had opened a national returns centre in Sheffield with logistics partner Advanced Supply Chain.",
+        "The automated facility is designed to improve stock visibility and return products to sale sooner."
+      ],
+      "why": "Returns infrastructure can influence stock availability and customer experience in online retail.",
+      "language": [
+        {
+          "term": "stock visibility",
+          "example": "Better stock visibility helps the retailer allocate products."
+        },
+        {
+          "term": "return to stock",
+          "example": "The operations team checks each item before its return to stock."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a transition package",
+      "example": "The company explained the transition package to affected employees."
+    },
+    {
+      "term": "clarify ownership",
+      "example": "Let's clarify ownership before the hiring project begins."
+    },
+    {
+      "term": "keep someone informed",
+      "example": "Please keep the candidate informed throughout the process."
+    }
+  ]
+}
