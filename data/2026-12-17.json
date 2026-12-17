@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "Currys reports higher first-half profits",
+      "summary": [
+        "On 17 December, UK electronics retailer Currys reported adjusted profit before tax of £34 million for the 26 weeks to 31 October 2026, up 55% from a year earlier.",
+        "Group revenue rose 6% to £4.468 billion on a reported basis."
+      ],
+      "why": "The results provide a current view of trading at a major UK and Nordic technology retailer.",
+      "language": [
+        {
+          "term": "adjusted profit before tax",
+          "example": "The report shows adjusted profit before tax for the first half."
+        },
+        {
+          "term": "interim results",
+          "example": "The finance team will present its interim results next week."
+        }
+      ]
+    },
+    {
+      "title": "Global-e agrees to acquire UK delivery company Starlinks",
+      "summary": [
+        "On 10 December, Global-e announced an agreement to acquire UK cross-border delivery provider Starlinks Global for £52.7 million upfront.",
+        "The transaction is expected to close in early January 2027, subject to customary conditions."
+      ],
+      "why": "The proposed deal could broaden cross-border delivery options for merchants serving the UK and EU.",
+      "language": [
+        {
+          "term": "a definitive agreement",
+          "example": "The two companies signed a definitive agreement."
+        },
+        {
+          "term": "subject to closing conditions",
+          "example": "The acquisition remains subject to closing conditions."
+        }
+      ]
+    },
+    {
+      "title": "Adobe introduces tools for AI shopping agents",
+      "summary": [
+        "On 16 December, Adobe announced tools intended to help brands identify and interact with personal AI shopping agents.",
+        "Adobe says its Commerce Business Agent can present authorised products and offers, with merchant and user consent."
+      ],
+      "why": "Retailers may need to consider how automated shopping tools interact with product information and checkout.",
+      "language": [
+        {
+          "term": "consumer consent",
+          "example": "The service requires consumer consent before sharing information."
+        },
+        {
+          "term": "a shopping agent",
+          "example": "A shopping agent can help customers compare products."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a revenue target",
+      "example": "The team reviewed its revenue target for next year."
+    },
+    {
+      "term": "seek clarification",
+      "example": "Please seek clarification on the candidate's notice period."
+    },
+    {
+      "term": "a commercial opportunity",
+      "example": "The team identified a commercial opportunity in the UK market."
+    }
+  ]
+}
