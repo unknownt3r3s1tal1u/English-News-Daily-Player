@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "title": "CloudWalk opens JIM.com storefronts to AI shopping agents",
+      "summary": [
+        "On December 17, CloudWalk said independent sellers using JIM.com could accept orders from AI shopping agents, and demonstrated a flower purchase using Visa Intelligent Commerce.",
+        "The company reported that its merchant-facing AI agent had completed more than 2.6 million tasks over nine months; this figure covers tasks such as catalog updates, not just purchases."
+      ],
+      "why": "Machine-readable storefronts could give smaller merchants another way to reach customers using AI assistants.",
+      "language": [
+        {
+          "term": "accept orders from",
+          "example": "The platform can accept orders from several sales channels."
+        },
+        {
+          "term": "a merchant-facing tool",
+          "example": "The team is testing a merchant-facing tool for updating product details."
+        }
+      ]
+    },
+    {
+      "title": "Pine Labs opens a waitlist for its AI payment wallet",
+      "summary": [
+        "On December 15, Pine Labs announced a waitlist for early access to Staq Wallet, a prepaid wallet designed for AI agent payments in India.",
+        "The company says users must approve each payment and that connections to leading AI platforms are planned to start in early 2027."
+      ],
+      "why": "The proposal illustrates how payment permissions and human approval may shape future e-commerce workflows.",
+      "language": [
+        {
+          "term": "open a waitlist for",
+          "example": "The team opened a waitlist for the new recruitment platform."
+        },
+        {
+          "term": "require prior approval",
+          "example": "Changes to the hiring budget require prior approval."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a machine-readable format",
+      "example": "The team exports candidate records in a machine-readable format."
+    },
+    {
+      "term": "be in the early-access phase",
+      "example": "The reporting tool is still in the early-access phase."
+    },
+    {
+      "term": "distinguish between A and B",
+      "example": "The report distinguishes between interviews scheduled and offers accepted."
+    }
+  ]
+}
