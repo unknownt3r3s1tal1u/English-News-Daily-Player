@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "UK job postings fell in November, REC tracker shows",
+      "summary": [
+        "The REC and Lightcast reported on December 18 that active UK job postings fell 10.9% from October to 1,591,797 in November.",
+        "New postings fell 10.1% to 693,218, while active logistics postings fell 16.9% month on month to 112,826."
+      ],
+      "why": "The figures give recruiters a timely view of advertised demand across the wider market and logistics roles.",
+      "language": [
+        {
+          "term": "advertised demand",
+          "example": "Advertised demand for logistics managers eased last month."
+        },
+        {
+          "term": "fall from A to B",
+          "example": "The number of open roles fell from twelve to nine."
+        }
+      ]
+    },
+    {
+      "title": "Great Britain retail sales volumes rose in November",
+      "summary": [
+        "On December 18, the Office for National Statistics estimated that Great Britain retail sales volumes rose 0.3% in November from October.",
+        "For the three months to November, volumes were 0.1% higher than in the three months to August."
+      ],
+      "why": "The figures help retailers put individual monthly performance in the context of wider consumer demand.",
+      "language": [
+        {
+          "term": "sales volumes",
+          "example": "The team compared sales volumes across the two quarters."
+        },
+        {
+          "term": "a rolling three-month period",
+          "example": "We review hiring results over a rolling three-month period."
+        }
+      ]
+    },
+    {
+      "title": "Visa expands agent-payment testing across CEMEA",
+      "summary": [
+        "Visa announced an expansion of its Agentic Ready programme to merchants and payment partners across Central and Eastern Europe, the Middle East and Africa.",
+        "In its December 18 announcement, Visa said more than 50 early participants were engaging in the acceptance programme to test agent-initiated transactions."
+      ],
+      "why": "The initiative could help payment providers and merchants prepare for AI-assisted commerce across regional markets.",
+      "language": [
+        {
+          "term": "an early participant",
+          "example": "The retailer became an early participant in the trial."
+        },
+        {
+          "term": "prepare for a transaction",
+          "example": "The payment team prepared for transactions in a new market."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "break down the figures",
+      "example": "The recruiter broke down the figures by location."
+    },
+    {
+      "term": "a readiness assessment",
+      "example": "The team completed a readiness assessment before the rollout."
+    },
+    {
+      "term": "a seasonal pattern",
+      "example": "The hiring report shows a seasonal pattern in retail."
+    }
+  ]
+}
