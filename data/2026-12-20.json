@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "Tesco plans a drone grocery trial in Chorley",
+      "summary": [
+        "On December 16, Tesco announced a proposed trial with Wing to deliver small grocery orders from its Chorley store to nearby homes.",
+        "The retailer says the trial would assess customer demand and operational performance; local planning permission is still required."
+      ],
+      "why": "The proposed test could inform how UK grocers combine store picking with last-mile delivery.",
+      "language": [
+        {
+          "term": "a top-up purchase",
+          "example": "The retailer offers rapid delivery for small top-up purchases."
+        },
+        {
+          "term": "assess customer demand",
+          "example": "The team will assess customer demand before expanding the service."
+        }
+      ]
+    },
+    {
+      "title": "Amazon and Zipline sign a drone delivery agreement",
+      "summary": [
+        "On December 18, Amazon said it signed an agreement with Zipline to deliver orders at US locations starting in 2027, predominantly for Amazon Now.",
+        "Amazon says locations will be announced closer to launch, and Zipline will operate under its own FAA certification."
+      ],
+      "why": "The agreement shows how an e-commerce company can add a specialist partner to its delivery network.",
+      "language": [
+        {
+          "term": "a delivery network",
+          "example": "The business is expanding its delivery network in Europe."
+        },
+        {
+          "term": "closer to launch",
+          "example": "We will share the final timeline closer to launch."
+        }
+      ]
+    },
+    {
+      "title": "Google introduces Gemini Helium for high-volume work",
+      "summary": [
+        "On December 18, Google announced Gemini Helium and said it was rolling out across its API, AI Studio and other products.",
+        "Google reports that, at its default setting, Helium used over 40% fewer output tokens than Gemini Hydrogen while matching its top intelligence score."
+      ],
+      "why": "A faster model designed for repeated tasks may affect the cost and design of business automation.",
+      "language": [
+        {
+          "term": "a high-volume workflow",
+          "example": "The team uses automation for high-volume workflows."
+        },
+        {
+          "term": "at the default setting",
+          "example": "The tool runs at the default setting unless the user changes it."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a small-basket order",
+      "example": "The retailer can process small-basket orders quickly."
+    },
+    {
+      "term": "an operational constraint",
+      "example": "Delivery coverage remains an operational constraint."
+    },
+    {
+      "term": "weigh up the options",
+      "example": "The hiring manager weighed up the options before choosing a supplier."
+    }
+  ]
+}
