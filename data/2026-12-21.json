@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "title": "Fusemachines adds AI usage analytics to its recruiting platform",
+      "summary": [
+        "On December 18, Fusemachines announced Talent Acquisition Analytics for its HireFoundry.ai recruiting platform.",
+        "The company says the module tracks how teams use AI across activities such as shortlisting and interviews."
+      ],
+      "why": "Recruiting leaders may use adoption data to identify training needs and discuss the value of AI tools.",
+      "language": [
+        {
+          "term": "track usage patterns",
+          "example": "The recruiting team tracks usage patterns before expanding the tool."
+        },
+        {
+          "term": "identify training needs",
+          "example": "The manager reviewed feedback to identify training needs."
+        }
+      ]
+    },
+    {
+      "title": "Eightfold announces workforce planning tools for people and AI",
+      "summary": [
+        "On December 16, Eightfold AI introduced Workforce Intelligence, combining talent information, AI agent profiles and work design.",
+        "The company says its Work Design feature is scheduled for early access in early 2027."
+      ],
+      "why": "Task-level planning may help HR teams discuss which capabilities require hiring, reskilling or automation.",
+      "language": [
+        {
+          "term": "break work into tasks",
+          "example": "We broke the role into tasks before revising the job description."
+        },
+        {
+          "term": "a capability gap",
+          "example": "The hiring manager identified a capability gap in data analysis."
+        }
+      ]
+    },
+    {
+      "title": "DX acquires UK–Ireland freight specialist Countrywide",
+      "summary": [
+        "On December 17, Countrywide Freight said it had been acquired by logistics group DX.",
+        "Countrywide provides freight distribution between Great Britain and Ireland as well as customs brokerage services."
+      ],
+      "why": "The deal brings cross-border delivery and customs expertise into a broader logistics group.",
+      "language": [
+        {
+          "term": "customs brokerage services",
+          "example": "The provider offers customs brokerage services for cross-border shipments."
+        },
+        {
+          "term": "integrate a business",
+          "example": "The leadership team is preparing to integrate the acquired business."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "compare adoption across teams",
+      "example": "We compared adoption across teams before the quarterly review."
+    },
+    {
+      "term": "the intended outcome",
+      "example": "The hiring brief should state the intended outcome clearly."
+    },
+    {
+      "term": "retain an existing service",
+      "example": "The client chose to retain the existing service during the transition."
+    }
+  ]
+}
