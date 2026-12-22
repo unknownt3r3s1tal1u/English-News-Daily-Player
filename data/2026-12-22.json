@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "title": "Amazon brings shopping recommendations to Instinct users",
+      "summary": [
+        "On December 21, Amazon announced that US users of the Instinct assistant could receive Amazon product recommendations through iMessage and RCS.",
+        "Users can follow a link to Amazon's app or website to research products further and complete a purchase."
+      ],
+      "why": "The partnership gives merchants another route to product discovery while keeping checkout on Amazon.",
+      "language": [
+        {
+          "term": "a product category",
+          "example": "The analyst compared conversion rates across each product category."
+        },
+        {
+          "term": "continue the conversation",
+          "example": "We can continue the conversation after the candidate's interview."
+        }
+      ]
+    },
+    {
+      "title": "Razorpay launches an agentic commerce engine",
+      "summary": [
+        "On December 21, Razorpay announced ACE, a service designed to connect merchant catalogues and payments with AI shopping interfaces.",
+        "The company says the service is live with more than 5,000 brands and supports a single UPI payment for purchases from multiple participating brands."
+      ],
+      "why": "The launch illustrates how payment providers are trying to simplify product discovery and checkout for merchants.",
+      "language": [
+        {
+          "term": "a single integration",
+          "example": "A single integration connects the store to several payment services."
+        },
+        {
+          "term": "a participating brand",
+          "example": "Each participating brand will update its product catalogue."
+        }
+      ]
+    },
+    {
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "summary": [
+        "On December 21, Anthropic announced Claude Opus 5.6 and Sonnet 5.6 for tasks including coding, analysis and design.",
+        "Anthropic says Sonnet 5.6 is the new default model on Claude's free plan."
+      ],
+      "why": "The release gives teams another option for drafting, analysis and everyday knowledge work.",
+      "language": [
+        {
+          "term": "a default model",
+          "example": "The team selected a default model for routine reports."
+        },
+        {
+          "term": "routine knowledge work",
+          "example": "The assistant helps with routine knowledge work such as drafting updates."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a purchase journey",
+      "example": "The team mapped the purchase journey from search to checkout."
+    },
+    {
+      "term": "take something into account",
+      "example": "We should take the candidate's notice period into account."
+    },
+    {
+      "term": "verify availability",
+      "example": "Please verify availability before scheduling the interview."
+    }
+  ]
+}
