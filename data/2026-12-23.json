@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "Digital Dubai announces an AI-powered skills platform",
+      "summary": [
+        "On December 23, Digital Dubai announced an AI-powered platform that brings learning, skills and credentials together.",
+        "The first phase targets Dubai government entities and employees; the platform's website says it is launching soon and individuals cannot yet access it."
+      ],
+      "why": "The initiative shows how public employers are planning to organise workforce learning and skills records.",
+      "language": [
+        {
+          "term": "a learning pathway",
+          "example": "The manager designed a learning pathway for new recruiters."
+        },
+        {
+          "term": "in its first phase",
+          "example": "In its first phase, the programme will support the European team."
+        }
+      ]
+    },
+    {
+      "title": "uFurnish introduces room-image shopping search",
+      "summary": [
+        "On December 9, furniture publication Big Furniture Group reported that UK comparison platform uFurnish was launching its Shop The Room tool.",
+        "The tool is designed to match items in a room image with products from more than 100 UK retailers, according to the company."
+      ],
+      "why": "Visual search gives retailers another way to make their product catalogues discoverable to shoppers.",
+      "language": [
+        {
+          "term": "match an image to a product",
+          "example": "The search tool can match an image to a product in the catalogue."
+        },
+        {
+          "term": "a product catalogue",
+          "example": "The retailer updates its product catalogue every week."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "build on existing skills",
+      "example": "The workshop helps recruiters build on existing skills."
+    },
+    {
+      "term": "coordinate the handover",
+      "example": "Please coordinate the handover before the new manager starts."
+    },
+    {
+      "term": "set a clear objective",
+      "example": "We should set a clear objective for the next hiring meeting."
+    }
+  ]
+}
