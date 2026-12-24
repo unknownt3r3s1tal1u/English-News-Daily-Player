@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "The Fragrance Shop works with UiPath on inventory forecasting",
+      "summary": [
+        "On December 16, UiPath announced that it was working with UK retailer The Fragrance Shop on AI-supported inventory management.",
+        "The retailer can use forecasts and recommendations to help allocate stock across its stores."
+      ],
+      "why": "More useful demand forecasts can help retail teams decide where to place products.",
+      "language": [
+        {
+          "term": "allocate stock",
+          "example": "The team will allocate stock based on local demand."
+        },
+        {
+          "term": "a forecasting tool",
+          "example": "The retailer uses a forecasting tool to plan seasonal orders."
+        }
+      ]
+    },
+    {
+      "title": "Moonshot AI introduces Kimi K3.2 Flash",
+      "summary": [
+        "On December 22, Moonshot AI introduced Kimi K3.2 Flash, a smaller model designed for everyday tasks.",
+        "The company says it is available through Kimi products, while API access and model weights are planned for the coming weeks."
+      ],
+      "why": "Teams considering AI tools have another option for routine tasks, with developer availability still to be confirmed.",
+      "language": [
+        {
+          "term": "for the coming weeks",
+          "example": "The hiring team has several interviews planned for the coming weeks."
+        },
+        {
+          "term": "developer access",
+          "example": "Developer access will be added after the initial release."
+        }
+      ]
+    },
+    {
+      "title": "Saudi fintech Barq receives preliminary Syrian payment licence",
+      "summary": [
+        "On December 22, the Central Bank of Syria granted Saudi fintech Barq an initial licence for electronic payments and money transfers.",
+        "The approval is preliminary; the company plans to begin services in the first quarter of 2027."
+      ],
+      "why": "The decision marks a regulatory step toward expanding regional digital payment infrastructure for businesses.",
+      "language": [
+        {
+          "term": "a preliminary licence",
+          "example": "The provider received a preliminary licence before beginning operations."
+        },
+        {
+          "term": "a regulatory step",
+          "example": "The team reviewed each regulatory step before entering the market."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "make a recommendation",
+      "example": "The recruiter will make a recommendation after the interviews."
+    },
+    {
+      "term": "review the rollout plan",
+      "example": "The project team will review the rollout plan on Monday."
+    },
+    {
+      "term": "a remaining requirement",
+      "example": "The candidate asked about the remaining requirements for the role."
+    }
+  ]
+}
