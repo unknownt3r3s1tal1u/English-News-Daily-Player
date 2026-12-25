@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "title": "DeepLumen tests AI-assisted tea orders in Hong Kong",
+      "summary": [
+        "On December 23, DeepLumen reported a live commerce pilot at WUXIAN TEA in Hong Kong from December 10 to 12.",
+        "Customers could place orders through a WhatsApp assistant and pay using eligible Visa cards."
+      ],
+      "why": "The pilot shows one way merchants can test conversational ordering alongside payment processing.",
+      "language": [
+        {
+          "term": "place an order",
+          "example": "Customers can place an order through the app."
+        },
+        {
+          "term": "a live demonstration",
+          "example": "The team arranged a live demonstration for the retailer."
+        }
+      ]
+    },
+    {
+      "title": "Lowe's establishes a corporate venture programme",
+      "summary": [
+        "On December 16, Lowe's announced a corporate venture programme targeting minority investments in early and growth-stage startups.",
+        "Its investment areas include e-commerce, customer experience, supply chains and store operations."
+      ],
+      "why": "The programme gives retail technology startups a possible route to investment and commercial partnerships.",
+      "language": [
+        {
+          "term": "a minority investment",
+          "example": "The company is considering a minority investment in a technology startup."
+        },
+        {
+          "term": "a growth-stage startup",
+          "example": "The recruiter focuses on leadership roles at growth-stage startups."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "move to the next stage",
+      "example": "The candidate will move to the next stage after the interview."
+    },
+    {
+      "term": "a potential partner",
+      "example": "We will discuss the proposal with a potential partner."
+    },
+    {
+      "term": "set expectations early",
+      "example": "Recruiters should set expectations early in the process."
+    }
+  ]
+}
