@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "ADP adds employer-of-record offering through Remote",
+      "summary": [
+        "On December 21, ADP announced the availability of ADP Global EOR, powered by Remote, for organisations using ADP Workforce Now.",
+        "Remote acts as the legal employer and manages contracts and payroll, while the client selects employees and directs their work."
+      ],
+      "why": "The service gives employers another way to hire across borders while dividing employment administration and day-to-day management.",
+      "language": [
+        {
+          "term": "an employer of record",
+          "example": "An employer of record can manage local payroll for overseas staff."
+        },
+        {
+          "term": "direct day-to-day work",
+          "example": "The local manager will direct day-to-day work after onboarding."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "divide responsibilities",
+      "example": "The two teams will divide responsibilities before launch."
+    },
+    {
+      "term": "manage employment contracts",
+      "example": "The provider will manage employment contracts for the new office."
+    },
+    {
+      "term": "a local requirement",
+      "example": "Please check each local requirement before hiring."
+    }
+  ]
+}
