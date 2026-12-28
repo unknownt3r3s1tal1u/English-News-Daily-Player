@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "Cohere and Aleph Alpha complete business combination",
+      "summary": [
+        "On December 23, Cohere announced that its business combination with German AI company Aleph Alpha had completed after the required regulatory approvals.",
+        "The combined business will operate globally under the Cohere brand, according to the companies."
+      ],
+      "why": "The completed deal combines Canadian and German AI teams serving businesses and public institutions.",
+      "language": [
+        {
+          "term": "complete a business combination",
+          "example": "The firms completed their business combination after receiving approval."
+        },
+        {
+          "term": "operate under a brand",
+          "example": "The acquired team will operate under the existing brand."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "receive regulatory approval",
+      "example": "The deal must receive regulatory approval before closing."
+    },
+    {
+      "term": "a combined team",
+      "example": "The combined team will support customers in Europe."
+    },
+    {
+      "term": "a transition period",
+      "example": "The hiring manager outlined the transition period for new employees."
+    }
+  ]
+}
