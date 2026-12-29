@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "title": "Everli joins Anthropic’s Claude Partner Network",
+      "summary": [
+        "On 28 December, Italy-focused e-grocery platform Everli announced that it had joined Anthropic’s Claude Partner Network.",
+        "Everli said it intends to explore AI for shopping, operations and retailers’ branded services; it did not announce a completed AI rollout."
+      ],
+      "why": "The partnership gives Everli access to training and support as it considers how to offer AI capabilities to grocery retail partners.",
+      "language": [
+        {
+          "term": "a retail partner",
+          "example": "We will share the new delivery plan with each retail partner."
+        },
+        {
+          "term": "a white-label service",
+          "example": "The team operates a white-label service for several grocery brands."
+        }
+      ]
+    },
+    {
+      "title": "noon products join YouTube Shopping in the UAE and Saudi Arabia",
+      "summary": [
+        "On 23 December, YouTube announced that eligible creators in the UAE and Saudi Arabia can tag noon products in videos, Shorts and livestreams.",
+        "Eligible YouTube Partner Program creators with at least 500 subscribers can join the affiliate programme and earn commissions from purchases of tagged products."
+      ],
+      "why": "The integration gives regional sellers another route to reach shoppers through creator content and gives creators a possible source of commission income.",
+      "language": [
+        {
+          "term": "tag a product",
+          "example": "Creators can tag a product in a video to help viewers find it."
+        },
+        {
+          "term": "a creator commission",
+          "example": "The platform explains how a creator commission is calculated."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "review an implementation plan",
+      "example": "The hiring manager will review an implementation plan before the meeting."
+    },
+    {
+      "term": "communicate the next steps",
+      "example": "Please communicate the next steps to each shortlisted candidate."
+    },
+    {
+      "term": "measure business outcomes",
+      "example": "We need clear metrics to measure business outcomes after launch."
+    }
+  ]
+}
