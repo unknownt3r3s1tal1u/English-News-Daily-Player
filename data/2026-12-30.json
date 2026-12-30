@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "title": "UK job postings on Indeed ease in December",
+      "summary": [
+        "In its 21 December UK labour-market snapshot, Indeed Hiring Lab reported that its UK Job Postings Index fell 2.3% in the four weeks to 11 December.",
+        "The index stood at 72 on 11 December, compared with a baseline of 100 on 1 February 2020; it measures postings on Indeed, not all UK vacancies."
+      ],
+      "why": "Recruiters can use platform trends alongside other evidence when planning sourcing and setting expectations with hiring managers.",
+      "language": [
+        {
+          "term": "a hiring slowdown",
+          "example": "A hiring slowdown may lengthen the time needed to secure approvals."
+        },
+        {
+          "term": "track job postings",
+          "example": "We track job postings across several markets before setting sourcing priorities."
+        }
+      ]
+    },
+    {
+      "title": "Pickle and Imweb plan AI shopping for brand-owned stores",
+      "summary": [
+        "On 29 December, South Korean media reported that AI assistant Pickle and online-store platform Imweb had formed a partnership.",
+        "The companies plan to integrate product search, cart and order-form assistance, with the first integration planned for Torriden’s store in January 2027."
+      ],
+      "why": "The planned integration could give brands another way to reach shoppers through an assistant while retaining their own storefronts.",
+      "language": [
+        {
+          "term": "a brand-owned store",
+          "example": "The team will launch the product on its brand-owned store."
+        },
+        {
+          "term": "approve a payment",
+          "example": "The customer must approve a payment before the order is placed."
+        }
+      ]
+    },
+    {
+      "title": "ABB introduces AI-assisted shopping in its mobile app",
+      "summary": [
+        "In late December, Azerbaijani bank ABB announced an AI-assisted shopping and payment service developed with Mastercard.",
+        "The bank says customers can compare offers and pay in its app; the initial selection covers products from retailer Irshad."
+      ],
+      "why": "The service illustrates how a financial app can connect product discovery, customer choice and payment in one journey.",
+      "language": [
+        {
+          "term": "compare product offers",
+          "example": "Customers can compare product offers before choosing a supplier."
+        },
+        {
+          "term": "confirm the final order",
+          "example": "Please confirm the final order before the team arranges delivery."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "a candidate shortlist",
+      "example": "I will send the candidate shortlist to the hiring manager tomorrow."
+    },
+    {
+      "term": "follow a consistent process",
+      "example": "We follow a consistent process when reviewing applications."
+    },
+    {
+      "term": "share a progress update",
+      "example": "Please share a progress update before the weekly meeting."
+    }
+  ]
+}
