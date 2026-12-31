@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "title": "Saledock integrates Shift4 payments for UK retailers",
+      "summary": [
+        "On 8 December, UK retail technology provider Saledock announced a partnership with Shift4 to integrate payment processing into its Celerant ONE platform.",
+        "Saledock says retailers can use one payment provider for in-store and online sales, with transaction amounts passed from the point-of-sale system to the terminal."
+      ],
+      "why": "Connecting payments across channels may simplify reconciliation and reduce manual entry for retailers using the platform.",
+      "language": [
+        {
+          "term": "payment processing",
+          "example": "The retailer is reviewing payment processing options for its new stores."
+        },
+        {
+          "term": "across sales channels",
+          "example": "The team tracks customer orders across sales channels."
+        }
+      ]
+    },
+    {
+      "title": "Shopify adds product-session analytics",
+      "summary": [
+        "On 22 December, Shopify announced four product-session reports showing how shoppers interact with individual products, from page views to purchases.",
+        "The reports were rolling out over the following days and count human sessions with detected browser activity, with data starting on 21 September 2026."
+      ],
+      "why": "Merchants can investigate products that attract views but have low add-to-cart rates and use the results to prioritise improvements.",
+      "language": [
+        {
+          "term": "a product page view",
+          "example": "A product page view does not always lead to an order."
+        },
+        {
+          "term": "an add-to-cart rate",
+          "example": "The team reviews the add-to-cart rate before changing a product page."
+        }
+      ]
+    },
+    {
+      "title": "Made-in-China.com launches an AI sourcing search",
+      "summary": [
+        "On 28 December, B2B marketplace Made-in-China.com announced that AI Mode was available in its homepage search bar.",
+        "The company says buyers can use descriptions, images or technical drawings to search for products and suppliers, then refine the request through follow-up messages."
+      ],
+      "why": "The tool gives buyers another way to build a supplier shortlist when they do not know the right product terminology; recommendations still need verification.",
+      "language": [
+        {
+          "term": "a sourcing request",
+          "example": "The buyer sent a sourcing request with the required specifications."
+        },
+        {
+          "term": "refine the requirements",
+          "example": "We can refine the requirements after speaking with the hiring manager."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "screen potential suppliers",
+      "example": "The procurement team will screen potential suppliers this week."
+    },
+    {
+      "term": "a reference image",
+      "example": "Please attach a reference image to the product brief."
+    },
+    {
+      "term": "identify a bottleneck",
+      "example": "The team used the weekly report to identify a bottleneck in scheduling."
+    }
+  ]
+}
