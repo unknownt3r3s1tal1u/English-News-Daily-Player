@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "title": "UK unfair-dismissal protections extend to employees after six months",
+      "summary": [
+        "From 1 January, the qualifying period for ordinary unfair-dismissal protection in England, Scotland and Wales falls from two years to six months.",
+        "The government says the change applies immediately to employees who already have six months’ service; existing day-one protections against discrimination and automatically unfair dismissal remain."
+      ],
+      "why": "Recruitment and HR teams should review how probation decisions and dismissal processes are managed for employees who meet the new qualifying period.",
+      "language": [
+        {
+          "term": "a qualifying period",
+          "example": "The HR team checked the qualifying period before explaining the policy."
+        },
+        {
+          "term": "continuous employment",
+          "example": "The policy applies after six months of continuous employment."
+        }
+      ]
+    },
+    {
+      "title": "ACI Worldwide and Aevi plan connected retail payments in Europe",
+      "summary": [
+        "On 3 December, ACI Worldwide announced a partnership with Aevi to connect in-store and online payment systems, starting in continental Europe.",
+        "The companies plan to combine Aevi’s in-person payment platform with ACI’s online platform; the announcement describes a planned integration rather than a completed retailer rollout."
+      ],
+      "why": "The planned connection could give international retailers a more joined-up view of payments as they expand across European markets.",
+      "language": [
+        {
+          "term": "an in-store payment",
+          "example": "The retailer wants to track each in-store payment alongside online transactions."
+        },
+        {
+          "term": "a connected platform",
+          "example": "A connected platform can help teams review information in one place."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "document a decision",
+      "example": "Please document the decision and share it with the hiring manager."
+    },
+    {
+      "term": "review a probation period",
+      "example": "The manager will review a probation period before confirming the next step."
+    },
+    {
+      "term": "a fair process",
+      "example": "A fair process gives each candidate the same opportunity to answer."
+    }
+  ]
+}
