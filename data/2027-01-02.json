@@ -1,0 +1,73 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "title": "Follow-up: UK’s new Temporary Shortage List takes effect",
+      "summary": [
+        "From 1 January, the UK’s new Temporary Shortage List applies to relevant Skilled Worker certificates of sponsorship assigned on or after that date.",
+        "The Home Office says jobs on the previous list that are absent from the new list can no longer be sponsored under that provision unless a transitional rule or another exception applies."
+      ],
+      "why": "Employers recruiting internationally should check the occupation code, the applicable list and any transitional provisions before assigning a certificate.",
+      "language": [
+        {
+          "term": "a shortage occupation",
+          "example": "The recruiter checked whether the role was listed as a shortage occupation."
+        },
+        {
+          "term": "sponsor an overseas worker",
+          "example": "The employer must meet the relevant requirements to sponsor an overseas worker."
+        }
+      ]
+    },
+    {
+      "title": "Pricer signs a European shelf-label agreement with Medi-Market",
+      "summary": [
+        "On 28 December, Pricer announced a five-year agreement to equip more than 400 Medi-Market stores in Europe with digital shelf-edge technology.",
+        "The rollout is planned to begin in January 2027 and extend over five years; the announced store count is a target, not completed deployment."
+      ],
+      "why": "Digital shelf labels can help retailers coordinate price and promotion information across stores, subject to successful implementation.",
+      "language": [
+        {
+          "term": "a digital shelf label",
+          "example": "A digital shelf label lets store teams update displayed prices centrally."
+        },
+        {
+          "term": "a phased rollout",
+          "example": "The team agreed on a phased rollout across the European stores."
+        }
+      ]
+    },
+    {
+      "title": "UAE begins first mandatory e-invoicing phase",
+      "summary": [
+        "From 1 January, the UAE’s first mandatory e-invoicing phase applies to in-scope businesses with annual revenue of at least AED 50 million.",
+        "The system covers relevant business-to-business and business-to-government transactions, subject to specified exclusions; businesses below the threshold have a later implementation date."
+      ],
+      "why": "Large businesses serving other businesses or government customers need their invoicing processes and accredited service providers ready for the applicable requirements.",
+      "language": [
+        {
+          "term": "an accredited provider",
+          "example": "The company selected an accredited provider before the deadline."
+        },
+        {
+          "term": "business-to-business transactions",
+          "example": "The finance team reviewed how the new process affects business-to-business transactions."
+        }
+      ]
+    }
+  ],
+  "further": [
+    {
+      "term": "confirm the job code",
+      "example": "Please confirm the job code before submitting the sponsorship request."
+    },
+    {
+      "term": "check the implementation date",
+      "example": "We will check the implementation date before updating the policy."
+    },
+    {
+      "term": "update the hiring plan",
+      "example": "The recruiter will update the hiring plan after the headcount review."
+    }
+  ]
+}
